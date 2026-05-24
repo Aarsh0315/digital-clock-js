@@ -1,0 +1,48 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#111;
+    color:white;
+    font-family:sans-serif;
+}
+
+.clock-container{
+    text-align:center;
+}
+
+.time-box{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+#time{
+    font-size:120px;
+    font-weight:300;
+}
+
+.right-time{
+    display:flex;
+    flex-direction:column;
+}
+
+#ampm,
+#seconds{
+    font-size:45px;
+    font-weight:300;
+}
+
+#date{
+    margin-top:20px;
+    font-size:40px;
+    font-weight:300;
+}
